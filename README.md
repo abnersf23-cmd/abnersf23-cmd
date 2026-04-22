@@ -1,16 +1,60 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Abner Ferreira
 
-<!--
-**abnersf23-cmd/abnersf23-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas  
+💻 Focado em Programação, Dados e Inteligência Artificial  
+🚀 Em constante evolução, criando projetos práticos para aprender e crescer  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 🧠 Sobre mim
+
+Sou apaixonado por tecnologia e estou construindo minha trajetória na área de desenvolvimento e Inteligência Artificial. Busco aprender na prática, criando projetos que envolvem lógica, dados e automação.
+
+Atualmente, estou explorando:
+- 🤖 Inteligência Artificial e automação
+- 🐍 Python para desenvolvimento e lógica
+- 📊 Análise de dados com SQL
+- 🧩 Criação de sistemas interativos
+
+
+
+## 🚀 Projetos em destaque
+
+🔗 **Dashboard de Gastos Pessoais**  
+Sistema para controle financeiro com visualização de dados e categorização de gastos.
+
+🔗 **Projeto Quiz Interativo**  
+Aplicação com lógica em Python e interface web (HTML/CSS/JS).
+
+🔗 **RENBA (Organismo Digital)**  
+Projeto experimental de Inteligência Artificial com comportamento evolutivo e tomada de decisão.
+
+
+## 🛠️ Tecnologias que utilizo
+
+- Python 🐍  
+- SQL 🗄️   
+- Git e GitHub 🔧
+- IA Generativa
+
+
+## 📈 Em desenvolvimento
+
+Atualmente focado em:
+- Inteligência Artificial aplicada
+- Automação de processos
+- Projetos com dados
+- Evolução do projeto RENBA
+
+
+## 📫 Contato
+
+📧 Email: abnersf23@gmail.com  
+💼 LinkedIn: https://www.linkedin.com/in/abner-ferreira-a0a1763a0/  
+🐙 GitHub: https://github.com/abnersf23-cmd  
+
+
+## ⚡ Objetivo
+
+Conquistar uma oportunidade de estágio na área de Tecnologia, com foco em Inteligência Artificial, onde eu possa aprender, contribuir e evoluir profissionalmente.
+
