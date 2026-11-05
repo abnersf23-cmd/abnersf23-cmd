@@ -18,11 +18,11 @@
 
 ##  Sobre Mim
 
-Sou um entusiasta de tecnologia que acredita na aprendizagem prática. Meu foco principal é o desenvolvimento de sistemas que simulam comportamentos inteligentes e automação eficiente.
+Sou um entusiasta de tecnologia que acredita na aprendizagem prática. Estudante de ADS com foco para pós em SUPLLY CHAIN ANALYTICS
 
-* 🤖 **Foco Atual:** Inteligência Artificial e sistemas adaptativos.
-* 🐍 **Linguagem Base:** Domínio em Python para automação e dados.
-* 📊 **Dados:** Experiência com SQL e análise estruturada.
+* 🤖 **Foco Atual:** Inteligência Artificial e analise de dados juntamente com inteligencia artificial
+* 🐍 **Linguagem Base:** estudante Python, estudante SQL
+* 📊 **Dados:** Experiência com SQL e IA para dados
 * 🧠 **Inovação:** Criador do **RENBA**, um organismo digital para desktop.
 
 
@@ -39,6 +39,7 @@ Sou um entusiasta de tecnologia que acredita na aprendizagem prática. Meu foco 
 
 | Projeto | Descrição | Status |
 | :--- | :--- | :--- |
+| **APP CONTROLE DE APORTES** |Controle de Aportes: app que organiza aportes, gastos e patrimônio, com dados do Banco Central, projeções com inflação e testes automatizados.
 | [**RENBA**](https://github.com/abnersf23-cmd/RENBA) | Organismo digital com memória e tomada de decisão adaptativa. | `Em desenvolvimento` |
 | **Dashboard de Gastos** | Sistema de controle financeiro com foco em visualização de dados. | `Em desenvolvimento` |
 | **Quiz Interativo** | Aplicação lógica em Python com interface web dinâmica. | `Em desenvolvimento` |
