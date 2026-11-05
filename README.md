@@ -56,7 +56,7 @@ Sou um entusiasta de tecnologia que acredita na aprendizagem prática. Estudante
 
 ## 🎯 Objetivo Profissional
 
-Busco uma oportunidade de **Estágio em Tecnologia** (IA, Dados ou Desenvolvimento Backend) para aplicar meus conhecimentos em Python e lógica de programação na resolução de desafios reais e escaláveis.
+Busco uma oportunidade na **Area de TEcnologia** (IA, Dados ou Machine Learning) para desenvolver na pratica meus conhecimentos em SQL e lógica de programação e controle de dados na resolução de desafios reais e escaláveis.
 
 <div align="right">
   <i>"Sempre aprendendo, sempre evoluindo."</i>
